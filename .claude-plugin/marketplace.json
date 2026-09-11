@@ -1,0 +1,31 @@
+{
+  "name": "claude-skill-plan-flights",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Plan flights: ranked flight options with price insights and a comparison table, powered by the Apify Google Flights Data Scraper.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-plan-flights",
+      "source": "./apify-plan-flights",
+      "skills": "./",
+      "description": "Plan flights: ranked flight options with price insights and a comparison table, powered by the Apify Google Flights Data Scraper.",
+      "keywords": [
+        "apify",
+        "google-flights",
+        "flights",
+        "airfare",
+        "trip-planning",
+        "travel",
+        "mcp",
+        "claude"
+      ],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
