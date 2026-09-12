@@ -6,6 +6,7 @@ author_url: https://github.com/johnisanerd
 license: MIT
 metadata:
   version: "1.0"
+  keywords: "plan flights, flight search, compare airfare, cheapest flight, round trip flights, multi-city, airline miles, price insights, trip planning, google flights, apify"
 ---
 
 # Plan Flights: ranked flight options with prices and stops
