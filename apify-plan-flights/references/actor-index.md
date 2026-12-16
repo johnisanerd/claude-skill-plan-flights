@@ -12,7 +12,6 @@ The primary Actor for this skill, plus the travel-data Actors worth chaining. Re
 |-------------|----------|-------|
 | Lodging for the same trip | `johnvc/google-hotels-search-scraper` | Pair airfare with hotels for a total trip cost. See the `apify-plan-hotel-stays` skill. |
 | A whole event or destination trip with logistics | both Actors | See the `apify-plan-a-trip` skill; it reuses this flight workflow. |
-| Destination discovery and trip ideas | `johnvc/google-travel-explore-api` | Find where to fly before pricing a route. |
 
 ## How to extend
 

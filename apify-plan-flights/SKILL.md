@@ -144,4 +144,3 @@ See `references/gotchas.md` for empty results, airport-code issues, the multi-ci
 - Plan lodging for the same trip: the `apify-plan-hotel-stays` skill, built on https://apify.com/johnvc/google-hotels-search-scraper?fpr=9n7kx3&fp_sid=skillrepo
 - Plan the whole trip (flights, lodging, and logistics): the `apify-plan-a-trip` skill.
 - Use the flights data as a raw API or dataset: the `apify-google-flights-api` and `apify-flight-price-api` skills.
-- Destination discovery: https://apify.com/johnvc/google-travel-explore-api?fpr=9n7kx3&fp_sid=skillrepo
